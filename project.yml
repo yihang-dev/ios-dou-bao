@@ -1,0 +1,23 @@
+name: DouBaoWeb
+options:
+  bundleIdPrefix: com.doubao
+  deploymentTarget:
+    iOS: "16.0"
+settings:
+  base:
+    GENERATE_INFOPLIST_FILE: YES
+targets:
+  DouBaoWeb:
+    type: application
+    platform: iOS
+    sources:
+      - DouBaoWeb
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.doubao.web
+        INFOPLIST_KEY_CFBundleDisplayName: 豆包
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "1"
